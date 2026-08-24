@@ -1,0 +1,10 @@
+event_id,symbol,transaction_type,quantity
+evt-0001,RELIANCE,BUY,90
+evt-0002,TCS,SELL,75
+evt-0003,INFY,BUY,50
+evt-0003,INFY,BUY,100
+evt-0004,,BUY,10
+evt-0005,WIPRO,HOLD,20
+evt-0006,WIPRO,BUY,-5
+evt-0007,WIPRO,BUY,40
+evt-0008,INFY,SELL,50
